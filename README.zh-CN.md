@@ -2,6 +2,18 @@
 
 [English](README.md) · [历史操作说明](docs/history.md) · [网络监测说明](docs/network.md) · [隐私说明](PRIVACY.md)
 
+## [下载 Claude 家宽保护 1.8.2 · macOS 通用版](https://github.com/SII-Galois221/claude-desktop-companion/releases/download/v1.8.2/Claude-Guard-1.8.2-macOS.zip)
+
+**已有分享版 1.7.x？** 保存工作，停止 Claude 任务并退出旧版保护程序。解压后用同名应用替换“应用程序”里的旧版，再打开即可。保留原来的配置和本地历史目录。需要 macOS 13+、Python 3.11+。本版使用本地临时签名，未经 Apple 公证。
+
+[升级、回滚与验收](guard/README.md) · [发布页](https://github.com/SII-Galois221/claude-desktop-companion/releases/tag/v1.8.2) · [校验文件](https://github.com/SII-Galois221/claude-desktop-companion/releases/download/v1.8.2/Claude-Guard-1.8.2-macOS.zip.sha256)
+
+下载上面的 ZIP 可获得包含 Orca 监测、美国中转故障切换和本机超时复核的分享版。源代码位于 [guard/](guard/)。Claude Desktop 19.x 暂不支持历史导入。
+
+---
+
+## 原版 Claude Desktop Companion（独立项目）
+
 一个 macOS 菜单栏工具：**备份当前 Claude Desktop 账号的本地 Code 历史，把保存的备份导入当前账号，并按需监测已有代理连接。**
 
 这是早期源码版本，界面为中文。本地历史功能目前仅支持已检查的 **Claude Desktop 5.1231.2**。项目与 Anthropic 无隶属关系；不承诺防封号，也不提供完整网络隔离。

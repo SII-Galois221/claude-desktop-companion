@@ -2,6 +2,18 @@
 
 [简体中文](README.zh-CN.md) · [History guide](docs/history.md) · [Network guide](docs/network.md) · [Privacy](PRIVACY.md)
 
+## [Download Claude Guard 1.8.2 for Mac](https://github.com/SII-Galois221/claude-desktop-companion/releases/download/v1.8.2/Claude-Guard-1.8.2-macOS.zip)
+
+**Upgrading from Guard 1.7.x?** Save work, stop Claude tasks and quit Guard. Replace the existing app in Applications with the extracted app of the same name. Keep your existing profile and backup directory. Requires macOS 13+ and Python 3.11+. Universal Apple silicon and Intel binary, ad-hoc signed and not notarized.
+
+[Upgrade and rollback guide (中文)](guard/README.md) · [Release notes](https://github.com/SII-Galois221/claude-desktop-companion/releases/tag/v1.8.2) · [SHA-256](https://github.com/SII-Galois221/claude-desktop-companion/releases/download/v1.8.2/Claude-Guard-1.8.2-macOS.zip.sha256)
+
+The Chinese-language [Guard edition](guard/) adds Orca monitoring, automatic US relay failover and egress checks during local diagnostic timeouts. History import remains disabled on Claude Desktop 19.x. To build this release, run `bash guard/build.sh` from the repository root.
+
+---
+
+## Original Claude Desktop Companion (separate app)
+
 ![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
